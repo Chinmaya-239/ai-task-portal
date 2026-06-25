@@ -40,10 +40,6 @@ export GEMINI_API_KEY=your-key-here
 docker-compose up --build
 ```
 
-- Frontend: http://localhost:5173
-- Backend API: http://localhost:8080
-- Swagger UI: http://localhost:8080/swagger-ui.html
-
 ---
 
 ### Option 2 — Run Manually
